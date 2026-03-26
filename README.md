@@ -1,8 +1,8 @@
-# 🔄 Recyle Pickup System
+# Recyle Pickup System
 
 A robust FiveM resource for picking up and managing recyclable items with ox_inventory integration. This system allows players to interact with various props throughout the world to collect recyclable materials.
 
-## 🌟 Features
+## Features
 
 - **Smart Prop Detection**: Automatically detects and registers recyclable props
 - **Inventory Integration**: Seamless integration with ox_inventory
@@ -12,14 +12,14 @@ A robust FiveM resource for picking up and managing recyclable items with ox_inv
 - **Robust Error Handling**: Comprehensive logging and error management
 - **Optimized Performance**: Efficient entity management and cleanup
 
-## 📋 Requirements
+##  Requirements
 
 - **Qbox Framework** (or compatible FiveM server)
 - **ox_inventory** - For inventory management
 - **ox_target** - For interaction system
 - **ox_lib** - For notifications and utilities
 
-## 🚀 Installation
+##  Installation
 
 1. **Download or clone** this resource to your server's `resources` folder
 2. **Ensure** the resource in your `server.cfg`:
@@ -28,7 +28,7 @@ A robust FiveM resource for picking up and managing recyclable items with ox_inv
    ```
 3. **Restart** your server or start the resource manually
 
-## 🎮 Usage
+##  Usage
 
 ### For Players
 
@@ -66,7 +66,7 @@ A robust FiveM resource for picking up and managing recyclable items with ox_inv
 ```
 *Directly adds a scrap item to your inventory for testing*
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Configuring Pickups
 
@@ -101,7 +101,7 @@ Config.Pickups = {
 }
 ```
 
-## 🔧 Technical Details
+##  Technical Details
 
 ### Event System
 
@@ -130,7 +130,7 @@ The system intelligently handles prop deletion:
 - Inventory capacity validation
 - Entity existence verification
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -164,7 +164,7 @@ exports.ox_inventory:GetItem('recyle_scrap')
 print(json.encode(Config.Pickups))
 ```
 
-## 🔄 Updates & Changelog
+##  Updates & Changelog
 
 ### Version 1.0.0
 - Initial release
@@ -179,7 +179,7 @@ print(json.encode(Config.Pickups))
 - Improved network ID management
 - Optimized entity searching
 
-## 🤝 Contributing
+##  Contributing
 
 1. **Fork** the repository
 2. **Create** a feature branch
@@ -187,11 +187,11 @@ print(json.encode(Config.Pickups))
 4. **Test** thoroughly
 5. **Submit** a pull request
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🆘 Support
+##  Support
 
 If you encounter any issues:
 
@@ -200,13 +200,11 @@ If you encounter any issues:
 3. **Verify** all dependencies are properly installed
 4. **Create** an issue with detailed information about your problem
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **ox_inventory** team for the excellent inventory system
 - **ox_target** team for the interaction framework
 - **ox_lib** team for utility functions
-- **FiveM community** for inspiration and feedback
 
----
 
-**Made with ❤️ for the FiveM community**
+
